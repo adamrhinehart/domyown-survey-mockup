@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DoMyOwn Customer Survey – Redesign Mockup</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -65,7 +65,7 @@
   .restart { margin-top: 24px; background: none; border: 0; color: #5B6573; font: 400 13px 'Open Sans', Arial, sans-serif; text-decoration: underline; cursor: pointer; }
   [hidden] { display: none !important; }
   @media (max-width: 600px) {
-    body { padding: 0; background: #fff; }
+    body { padding: 0 0 calc(120px + env(safe-area-inset-bottom)); background: #fff; }
     .mock-note { padding: 10px 16px; margin: 0; background: #F3F4F2; }
     .card { border: 0; border-radius: 0; }
     .header { gap: 12px; padding: 16px 20px; }
